@@ -1,6 +1,6 @@
 {
-    "version": "3.0.1",
+    "version": "3.0.2",
     "updateLog": [
-        "Fixed an issue some people were having with the UI when not playing on canary."
+        "Added support for jaksam_inventory, qs-inventory, tgiann-inventory and one_inventory."
     ]
 }
