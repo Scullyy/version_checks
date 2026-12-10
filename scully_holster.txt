@@ -1,7 +1,16 @@
 {
-    "version": "3.3.5",
+    "version": "3.3.6",
     "updateLog": [
-        "Fixed an issue with the EnableVehicleAnim config option not working correctly.",
-        "Fixed an issue where weapons would display on the steering wheel."
+        "Added clothing collection support, holster, belt, vest and bag numbers no longer need updating after GTA updates or when adding more addon clothing.",
+        "ThinLineSanctuary 6360 holsters, duty belts and Guardian LBV now come preconfigured and if you are using their addon pack you no longer need to change the numbers.",
+        "Added a /holsterdebug command that shows the collection and number of the clothing you're wearing.",
+        "Holsters, duty belts and vests now update when you change clothes, not only when you switch weapons.",
+        "You can now have weapon specific draw and holster animations.",
+        "You can now configure if you can shoot, aim or melee while drawing or holstering a weapon.",
+        "Fixed your holster showing a gun while you're holding it if the gun was already out when putting the outfit on.",
+        "Fixed holster sounds sometimes not playing.",
+        "Fixed a holster animation playing after being revived or getting out of a vehicle.",
+        "Fixed holstering cancelling emotes and other animations.",
+        "Fixed being able to pull a trunk-only weapon at a vehicle with no trunk."
     ]
 }
